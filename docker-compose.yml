@@ -1,0 +1,51 @@
+# Six separate containers; one page each. Host ports 8080–8085 -> container 80.
+# Open: http://localhost:8080 (index) … http://localhost:8085 (checkout)
+
+services:
+  index:
+    build:
+      context: .
+      dockerfile: Dockerfile.index
+    image: page-index:latest
+    ports:
+      - "127.0.0.1:8080:80"
+
+  products:
+    build:
+      context: .
+      dockerfile: Dockerfile.products
+    image: page-products:latest
+    ports:
+      - "127.0.0.1:8081:80"
+
+  about:
+    build:
+      context: .
+      dockerfile: Dockerfile.about
+    image: page-about:latest
+    ports:
+      - "127.0.0.1:8082:80"
+
+  contact:
+    build:
+      context: .
+      dockerfile: Dockerfile.contact
+    image: page-contact:latest
+    ports:
+      - "127.0.0.1:8083:80"
+
+  cart:
+    build:
+      context: .
+      dockerfile: Dockerfile.cart
+    image: page-cart:latest
+    ports:
+      - "127.0.0.1:8084:80"
+
+  checkout:
+    build:
+      context: .
+      dockerfile: Dockerfile.checkout
+    image: page-checkout:latest
+    ports:
+      - "127.0.0.1:8085:80"

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products - ShopEasy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">Shop<span>Easy</span></div>
+      <nav class="nav">
+        <a href="http://127.0.0.1:8080/">Home</a>
+        <a href="http://127.0.0.1:8081/">Products</a>
+        <a href="http://127.0.0.1:8082/">About</a>
+        <a href="http://127.0.0.1:8083/">Contact</a>
+        <a href="http://127.0.0.1:8084/">Cart</a>
+        <a href="http://127.0.0.1:8085/">Checkout</a>
+      </nav>
+      <button class="cart-btn" id="cart-toggle">
+        🛒 Cart <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div>
+          <h1>Our Products</h1>
+          <p>Browse the featured items below and add them to your cart.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section">
+      <div class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products-grid" id="products-grid">
+          <!-- Products rendered by JavaScript -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button class="cart-close" id="cart-close">&times;</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <!-- Cart items rendered by JavaScript -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        Total: $<span id="cart-total">0.00</span>
+      </div>
+      <button class="btn-primary btn-full" id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> ShopEasy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
